@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpsp-email-unlock/locker",
+	"title": "WPSP Email Unlock",
+	"category": "widgets",
+	"icon": "lock",
+	"description": "Hides the blocks inside until a visitor enters their email address.",
+	"keywords": [ "email", "unlock", "lock", "gate", "subscribe" ],
+	"textdomain": "wpsp-email-unlock",
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./editor.js",
+	"editorStyle": "file:./editor.css"
+}

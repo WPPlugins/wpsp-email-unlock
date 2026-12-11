@@ -1,0 +1,13 @@
+.wpsp-email-unlock-editor {
+	border: 2px dashed #2563eb;
+	border-radius: 6px;
+	padding: 12px 16px;
+}
+
+.wpsp-email-unlock-editor__label {
+	margin: 0 0 8px;
+	color: #2563eb;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+}

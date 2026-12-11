@@ -1,0 +1,116 @@
+/**
+ * WPSP Email Unlock — front-end styles.
+ *
+ * The button/input selectors are scoped two classes deep on purpose: themes
+ * style bare `button` and `input` elements aggressively, and a single class
+ * is not specific enough to win against them.
+ *
+ * @package WPSPEmailUnlock
+ */
+
+.wpsp-email-unlock {
+	margin: 1.5em 0;
+}
+
+.wpsp-email-unlock.is-checking .wpsp-email-unlock__box {
+	visibility: hidden;
+}
+
+.wpsp-email-unlock .wpsp-email-unlock__box {
+	padding: 24px;
+	border: 1px solid #e0e0e0;
+	border-radius: 8px;
+	background: #f8f9fb;
+}
+
+.wpsp-email-unlock .wpsp-email-unlock__heading {
+	margin: 0 0 4px;
+	color: #1d2327;
+	font-size: 1.2em;
+	font-weight: 700;
+}
+
+.wpsp-email-unlock .wpsp-email-unlock__message {
+	margin: 0 0 16px;
+	color: #555;
+}
+
+.wpsp-email-unlock .wpsp-email-unlock__row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.wpsp-email-unlock .wpsp-email-unlock__email {
+	flex: 1 1 220px;
+	padding: 10px 12px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	background: #fff;
+	font-size: 1rem;
+}
+
+/*
+ * Qualified with the element and the theme-sensitive box properties spelled
+ * out: themes style bare button elements (size, shadow, hover colours) and a
+ * class-only selector can lose that tie on some dark themes.
+ */
+.wpsp-email-unlock button.wpsp-email-unlock__button {
+	min-width: 0;
+	min-height: 0;
+	box-shadow: none;
+	text-transform: none;
+	letter-spacing: normal;
+	padding: 10px 22px;
+	border: none;
+	border-radius: 6px;
+	background-color: var( --wpsp-email-unlock-primary, #2563eb );
+	color: #fff;
+	font-size: 1rem;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.wpsp-email-unlock button.wpsp-email-unlock__button:disabled {
+	opacity: 0.6;
+	cursor: default;
+}
+
+.wpsp-email-unlock .wpsp-email-unlock__consent {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	margin-top: 12px;
+	font-size: 0.85em;
+	color: #555;
+}
+
+.wpsp-email-unlock .wpsp-email-unlock__consent input {
+	margin-top: 3px;
+}
+
+.wpsp-email-unlock .wpsp-email-unlock__hp {
+	position: absolute;
+	left: -9999px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.wpsp-email-unlock .wpsp-email-unlock__response {
+	margin: 12px 0 0;
+	font-size: 0.9em;
+	color: #b32d2e;
+}
+
+.wpsp-email-unlock .screen-reader-text {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect( 0, 0, 0, 0 );
+	border: 0;
+	white-space: nowrap;
+}

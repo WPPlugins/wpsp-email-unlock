@@ -1,0 +1,108 @@
+/**
+ * WPSP Email Unlock — admin page styles.
+ *
+ * @package WPSPEmailUnlock
+ */
+
+/* Branded header — product icon + title, above the tabs. */
+.wpsp-email-unlock-settings-header {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin: 16px 0 4px;
+}
+
+.wpsp-email-unlock-settings-header__icon {
+	width: 44px;
+	height: 44px;
+	border-radius: 10px;
+	flex-shrink: 0;
+}
+
+.wpsp-email-unlock-settings-header__title {
+	margin: 0;
+}
+
+.wpsp-email-unlock-upgrade-banner {
+	background: #fff3cd;
+	border-left: 4px solid #ffc107;
+	padding: 10px 16px;
+	margin: 12px 0;
+	border-radius: 6px;
+}
+
+/*
+ * Settings panel — the bordered card wrapping the tabs and their content.
+ * Deliberately mirrors WPSP Email Unlock Pro's wpsp-email-unlock-pro-settings-panel chrome (same
+ * card, same tab shape, same spacing) so Free and Pro read as the same
+ * quality of product — only the accent color differs, using WordPress
+ * admin's own default blue instead of Pro's violet, since violet is this
+ * ecosystem's established Pro-tier signifier and should stay a Pro-only
+ * visual cue.
+ */
+.wpsp-email-unlock-settings-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	box-shadow: 0 1px 2px rgba( 0, 0, 0, 0.04 );
+	margin-top: 16px;
+	overflow: hidden;
+}
+
+.wpsp-email-unlock-settings-panel .nav-tab-wrapper {
+	margin: 0;
+	padding: 10px 10px 0;
+	border-bottom: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+.wpsp-email-unlock-settings-panel .nav-tab {
+	border: 1px solid #dcdcde;
+	border-bottom: none;
+	border-radius: 6px 6px 0 0;
+	background: #eef0f1;
+	color: #50575e;
+	margin-right: 4px;
+	margin-bottom: 0;
+	padding: 8px 16px;
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.wpsp-email-unlock-settings-panel .nav-tab:hover {
+	background: #fff;
+	color: #2271b1;
+}
+
+.wpsp-email-unlock-settings-panel .nav-tab-active,
+.wpsp-email-unlock-settings-panel .nav-tab-active:hover {
+	background: #fff;
+	border-color: #dcdcde;
+	color: #2271b1;
+	position: relative;
+	top: 1px;
+}
+
+.wpsp-email-unlock-settings-panel .wpsp-email-unlock-settings-panel__content {
+	padding: 24px 24px 20px;
+}
+
+.wpsp-email-unlock-settings-panel .form-table th {
+	padding-left: 0;
+}
+
+.wpsp-email-unlock-settings-panel .form-table input[type="text"],
+.wpsp-email-unlock-settings-panel .form-table textarea {
+	border-radius: 6px;
+	border-color: #c3c4c7;
+}
+
+.wpsp-email-unlock-settings-panel .form-table input:focus,
+.wpsp-email-unlock-settings-panel .form-table textarea:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.wpsp-email-unlock-settings-panel .button,
+.wpsp-email-unlock-settings-panel .button-secondary {
+	border-radius: 6px;
+}
